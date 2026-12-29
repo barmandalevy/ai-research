@@ -10,12 +10,16 @@ Technical reports and measurements on running speech recognition, long-term memo
 
 ### 1. Barakeet: Local Speech Recognition That Says Which Words to Doubt
 A small 6-hypothesis beam search on top of NVIDIA Parakeet TDT 0.6B v2 that marks uncertain words and lists alternatives (~25 ms), plus a benchmark warning on the default ONNX Runtime + Core ML split on Apple Silicon (0.23 s vs. 0.07 s).
-* **Read & PDF:** [https://vortechpro.com/research/parakeet/barakeet.pdf](https://vortechpro.com/research/parakeet/barakeet.pdf)
+* **Read & PDF:** [https://vortechpro.com/research/parakeet/](https://vortechpro.com/research/parakeet/)
 * **DOI:** [10.5281/zenodo.25676168](https://doi.org/10.5281/zenodo.25676168)
+
+### 2. MemBARBER: Adaptive Trimming of Conversation Memory in the Background, With No Wait Between Turns
+Shortens a long conversation only while the user or the assistant is speaking, on one graphics chip shared by the language model and the voice. The trim stops when the user pauses, continues in the next turn, and swaps in a finished copy, so the next answer does not wait for it.
+* **Read & PDF:** [https://vortechpro.com/research/membarber/](https://vortechpro.com/research/membarber/)
+* **DOI:** [10.5281/zenodo.25733349](https://doi.org/10.5281/zenodo.25733349)
 
 ---
 
 ## In Progress
-* **MemBARBER** — Concurrent context-window trimming while the user or assistant is speaking.
 * **RouterFunnel** — Tiered routing from small, fast models up to a 35B local model.
 * **MemBAR** — Self-updating long-term memory with proactive recall and overnight deduplication.
