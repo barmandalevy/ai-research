@@ -18,8 +18,12 @@ Shortens a long conversation only while the user or the assistant is speaking, o
 * **Read & PDF:** [https://vortechpro.com/research/membarber/](https://vortechpro.com/research/membarber/)
 * **DOI:** [10.5281/zenodo.25733349](https://doi.org/10.5281/zenodo.25733349)
 
+### 3. RouterFunnel: Deciding Which Tool a Spoken Line Needs in the Pause Before the Answer
+A small router on the processor (~25 ms) decides in the pause of the speaker whether a line is only talk; the 35B chat model is asked only when the small one is not sure. On 364 lines of real use, both together chose right in 98.1%, the big model alone in 95.9%. A third small decision picks the source by meaning: an offline encyclopedia for facts that cannot change, the web for facts that can.
+* **Read & PDF:** [https://vortechpro.com/research/routerfunnel/](https://vortechpro.com/research/routerfunnel/)
+* **DOI:** [10.5281/zenodo.25797128](https://doi.org/10.5281/zenodo.25797128)
+
 ---
 
 ## In Progress
-* **RouterFunnel** — Tiered routing from small, fast models up to a 35B local model.
 * **MemBAR** — Self-updating long-term memory with proactive recall and overnight deduplication.
