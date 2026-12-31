@@ -11,6 +11,8 @@ Technical reports and measurements on speech recognition, long-term memory, cont
 ### 1. MemBAR: Data Engineering for AI Memory — State-Aware Recall in Long-Term Conversational Systems
 **[Read](https://vortechpro.com/research/membar/)** · **[PDF](https://vortechpro.com/research/membar/membar.pdf)** · **[DOI: 10.5281/zenodo.25801814](https://doi.org/10.5281/zenodo.25801814)** · All answers: [LongMemEval](https://vortechpro.com/research/membar/membar-longmemeval.pdf), [LoCoMo](https://vortechpro.com/research/membar/membar-locomo.pdf)
 
+*I didn't start with a formula. I started with a question: if my dog dies, will my AI ask me if we're going for a walk?*
+
 A complete long-term memory for a personal AI assistant. It writes short notes in the pauses of a talk, checks and merges them at night, knows what has changed and what is over, and brings up a memory by itself only when it fits. The paper is an 80-page build guide with every setting and every prompt.
 
 | Public test | Right answers |
@@ -18,7 +20,7 @@ A complete long-term memory for a personal AI assistant. It writes short notes i
 | LongMemEval (500 questions) | **96.2%** |
 | LoCoMo (1,540 questions) | **91.6%** |
 
-[![MemBAR on LongMemEval, compared with selected systems](https://vortechpro.com/research/membar/og.jpg)](https://vortechpro.com/research/membar/)
+[![MemBAR on LongMemEval, compared with selected systems](https://vortechpro.com/research/membar/og.jpg?v=3)](https://vortechpro.com/research/membar/)
 
 Language model in these two tests: Qwen 4 35B-A3B, hosted. The assistant itself runs locally every day. How the tests were run, and their limits, are in the paper.
 
